@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Instant Vintage</title>
+
+  <style>
+    :root {
+      --bg: #0e0e0e;
+      --fg: #e6e6e6;
+      --muted: #8a8a8a;
+      --accent: #b89b5e; /* muted gold */
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+                   Roboto, Helvetica, Arial, sans-serif;
+      letter-spacing: 0.3px;
+    }
+
+    .wrap {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+
+    .content {
+      max-width: 520px;
+      text-align: left;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      font-weight: 600;
+      margin: 0 0 18px 0;
+      letter-spacing: 1.5px;
+    }
+
+    p {
+      font-size: 1rem;
+      line-height: 1.7;
+      margin: 0 0 18px 0;
+      color: var(--fg);
+    }
+
+    .muted {
+      color: var(--muted);
+    }
+
+    .rule {
+      width: 40px;
+      height: 1px;
+      background: var(--accent);
+      margin: 28px 0;
+    }
+
+    footer {
+      margin-top: 36px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <div class="content">
+      <h1>INSTANT&nbsp;VINTAGE</h1>
+
+      <p>
+        Made by free-thinkers for free-thinkers. Instant Vintage creates considered gear for people who don’t need
+        to announce themselves.
+      </p>
+
+      <p>
+        Designed with restraint. Produced in limited numbers.
+        Built to age well — in fit, in form, and in character.
+      </p>
+
+      <div class="rule"></div>
+
+      <p class="muted">
+        The first pieces are currently in development.
+        Access will be limited.
+      </p>
+
+      <footer>
+        © Instant Vintage
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
